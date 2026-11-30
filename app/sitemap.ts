@@ -1,4 +1,4 @@
-﻿import type { MetadataRoute } from "next";
+import type { MetadataRoute } from "next";
 import { TOOLS } from "@/lib/tools";
 import { absoluteUrl } from "@/lib/site";
 
@@ -22,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/tools", changeFrequency: "weekly", priority: 0.9 },
     ...TOOLS.map((t) => ({ path: `/${t.slug}`, changeFrequency: "weekly" as const, priority: 0.9 })),
     { path: "/about", changeFrequency: "monthly", priority: 0.6 },
+    { path: "/community", changeFrequency: "daily", priority: 0.7 },
     { path: "/contact", changeFrequency: "monthly", priority: 0.5 },
     { path: "/privacy", changeFrequency: "monthly", priority: 0.3 },
     { path: "/terms", changeFrequency: "monthly", priority: 0.3 },
