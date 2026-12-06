@@ -50,6 +50,7 @@ export const NETWORK = [
   { label: "ILoveConvert", href: "https://iloveconvert.codelove.in" },
   { label: "Webly – Website Tools", href: "https://webly.codelove.in" },
   { label: "Minisites – Small Website", href: "https://minisites.codelove.in" },
+  { label: "Noise Remover", href: "https://noiseremover.codelove.in" },
 ] as const;
 
 /** Related how-to guides on the main CodeLove site (linked from the footer). */
