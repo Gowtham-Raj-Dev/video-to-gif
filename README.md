@@ -57,7 +57,7 @@ components/          UI + section components
   ui/                Reveal, Magnetic primitives
 lib/
   tools.ts           Single source of truth for all tool content & SEO
-  content.ts         Home page content (features, testimonials, FAQ…)
+  content.ts         Home page content (features, stats, FAQ…)
   seo.ts             Metadata + JSON-LD helpers
   site.ts            Global site config
 ```

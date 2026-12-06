@@ -1,4 +1,4 @@
-﻿import type { IconName } from "./tools";
+﻿import { TOOLS, type IconName } from "./tools";
 
 export interface WhyItem {
   icon:
@@ -17,7 +17,7 @@ export interface WhyItem {
 }
 
 export const TRUST_BADGES = [
-  "100K+ Files Processed",
+  "Runs in Your Browser",
   "Fast Browser Processing",
   "Privacy First",
   "Free Forever Tools",
@@ -100,70 +100,12 @@ export interface Stat {
   decimals?: number;
 }
 
+// Only facts that are true by construction: counted from the tool list or fixed by how the site works.
 export const STATS: Stat[] = [
-  { value: 100, suffix: "K+", label: "Files Converted" },
-  { value: 500, suffix: "K+", label: "Downloads" },
-  { value: 99.9, suffix: "%", label: "Uptime", decimals: 1 },
-  { value: 4.9, suffix: "★", label: "User Rating", decimals: 1 },
-];
-
-export interface Testimonial {
-  name: string;
-  role: string;
-  initials: string;
-  quote: string;
-  gradient: string;
-}
-
-export const TESTIMONIALS: Testimonial[] = [
-  {
-    name: "Arjun Mehta",
-    role: "Frontend Developer",
-    initials: "AM",
-    gradient: "from-cyan-400 to-blue-500",
-    quote:
-      "I convert bulky demo GIFs to MP4 for our docs constantly. It's instant, private, and the file sizes are unbelievably small. This replaced three tools for me.",
-  },
-  {
-    name: "Sofia Rossi",
-    role: "Content Creator",
-    initials: "SR",
-    gradient: "from-fuchsia-400 to-pink-500",
-    quote:
-      "The 9:16 crop presets are a lifesaver for Reels. No watermark, no signup, and it just works on my phone. I use it every single day.",
-  },
-  {
-    name: "Daniel Kim",
-    role: "Product Designer",
-    initials: "DK",
-    gradient: "from-emerald-400 to-cyan-400",
-    quote:
-      "Beautiful interface and genuinely fast. Resizing GIFs for our design system used to be a chore — now it takes seconds and the quality is perfect.",
-  },
-  {
-    name: "Priya Nair",
-    role: "YouTuber",
-    initials: "PN",
-    gradient: "from-amber-400 to-rose-500",
-    quote:
-      "I compress every upload to hit size limits without losing quality. It's fast, free, and the fact that nothing gets uploaded to a server sold me instantly.",
-  },
-  {
-    name: "Marcus Lee",
-    role: "Social Media Manager",
-    initials: "ML",
-    gradient: "from-indigo-400 to-cyan-400",
-    quote:
-      "Managing content for five brands means constant reformatting. GIF Studio's crop and resize tools keep everything on-brand and platform-perfect.",
-  },
-  {
-    name: "Elena Vasquez",
-    role: "Motion Designer",
-    initials: "EV",
-    gradient: "from-sky-400 to-emerald-400",
-    quote:
-      "The video to GIF quality is the best I've found in a browser tool. Clean palettes, smooth loops, zero fuss. It feels like a premium native app.",
-  },
+  { value: TOOLS.length, suffix: "", label: "Free tools" },
+  { value: 0, suffix: "", label: "Files uploaded to a server" },
+  { value: 0, suffix: "", label: "Watermarks" },
+  { value: 0, suffix: "", label: "Sign-ups needed" },
 ];
 
 export interface Faq {
