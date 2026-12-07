@@ -7,13 +7,14 @@ export const dynamic = "force-static";
 
 // Date the pages text last really changed. Update it by hand when content changes; a lastmod that moves on every
 // deploy teaches Google to ignore it.
-const LAST_CONTENT_UPDATE = "2026-11-21";
+// 2026-12-06: made-up testimonials and stats removed from the home page and shared content (7dd866a).
+const LAST_CONTENT_UPDATE = "2026-12-06";
 
 /**
  * Emitted as /sitemap.xml by the static export. Tool URLs come from the same
  * TOOLS list that feeds generateStaticParams in app/[slug]/page.tsx, so the
- * sitemap cannot drift from the pages that are actually built. lastmod is the
- * build time, so every deploy tells crawlers the pages are fresh.
+ * sitemap cannot drift from the pages that are actually built. lastmod is
+ * LAST_CONTENT_UPDATE above, not the build time.
  */
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = LAST_CONTENT_UPDATE;
