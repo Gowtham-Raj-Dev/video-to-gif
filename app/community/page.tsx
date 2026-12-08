@@ -3,12 +3,18 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import CommunityBoard from "@/components/CommunityBoard";
 import { buildMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = buildMetadata({
-  title: "Community Messages — GIF Tool Ideas & Feedback",
-  description:
-    "Share feedback, GIF conversion presets, quality suggestions, or bug reports for GIF Studio (videotogif.codelove.in).",
-  path: "/community",
-});
+// The board's messages load in the browser from Firestore, so crawlers see an empty board ("0 messages"). An empty
+// page in the index is thin content that drags the whole site down, so it stays noindex (links still followed) and
+// out of the sitemap until it has real, server-rendered messages.
+export const metadata: Metadata = {
+  ...buildMetadata({
+    title: "Community Messages — GIF Tool Ideas & Feedback",
+    description:
+      "Share feedback, GIF conversion presets, quality suggestions, or bug reports for GIF Studio (videotogif.codelove.in).",
+    path: "/community",
+  }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function CommunityPage() {
   return (

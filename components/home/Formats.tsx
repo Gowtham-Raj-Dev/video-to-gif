@@ -31,8 +31,8 @@ export function Formats() {
     <section className="container-px py-[50px]">
       <SectionHeading
         eyebrow="Supported Formats"
-        title="Bring almost anything, export what you need"
-        description="Wide format support across video and GIF, with high-quality output every time."
+        title="What goes in, what comes out"
+        description="Video tools export H.264 MP4, which plays on phones, chat apps and the web. GIF tools export looping GIFs."
       />
       <Reveal className="mt-14">
         <div className="grid gap-5 md:grid-cols-2">

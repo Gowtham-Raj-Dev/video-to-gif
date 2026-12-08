@@ -7,9 +7,9 @@ export function FeatureShowcase() {
   return (
     <section id="features" className="container-px scroll-mt-24 py-[50px]">
       <SectionHeading
-        eyebrow="Feature Showcase"
-        title="Made for the way you create"
-        description="Whether you're shipping product, growing an audience, or posting daily — the toolkit adapts to you."
+        eyebrow="Use Cases"
+        title="Three jobs people use it for"
+        description="Each one with the settings that usually work, taken from what the tools actually do."
       />
 
       <div className="mt-16 space-y-16 sm:space-y-24">

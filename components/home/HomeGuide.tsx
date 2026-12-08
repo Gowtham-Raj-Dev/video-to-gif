@@ -1,33 +1,33 @@
 ﻿import Link from "next/link";
 
 /**
- * Home-page text for the phrases people search. Each block answers one question in a few sentences and links to the
- * tool that does the job, so the home page has its own text instead of repeating the tool pages.
+ * Home-page guide. Each block answers one practical question in plain words (no exact-match keyword headings) and
+ * links to the tool that does the job, so the home page has its own text instead of repeating the tool pages.
  */
 const BLOCKS = [
   {
-    heading: "Video to GIF converter free: how it works",
-    body: "Open the MP4 to GIF tool, choose a video, then pick where the GIF starts, how many seconds it lasts, the frame rate and the width. The converter runs ffmpeg inside your browser tab, so the clip is never uploaded and the finished GIF has no watermark.",
+    heading: "How the video to GIF converter works",
+    body: "Open the MP4 to GIF tool, choose a video, then pick where the GIF starts, how many seconds it lasts, the frame rate and the width. In High quality mode ffmpeg first builds a 256-color palette from your clip and then maps every frame to it, which gives cleaner colors than a generic palette. All of this runs inside your browser tab, so the clip is never uploaded.",
     href: "/video-to-gif/",
     link: "Convert MP4 to GIF",
   },
   {
-    heading: "A GIF maker free of signups and watermarks",
-    body: "GIF Studio is a GIF maker free to use as often as you like. Trim the best few seconds of a screen recording or phone clip, keep the width near 480 px for a light file, and download a looping GIF you can paste into chats, docs and READMEs.",
+    heading: "Why GIFs get so big, and what to change first",
+    body: "Every GIF frame is a full picture, so size grows with length × frame rate × width × height. Length matters most: 3 seconds instead of 10 keeps only 30% of the frames. Halving the width cuts each frame to roughly a quarter of the pixels. Dropping from 24 to 12 fps roughly halves it again. Change those before reaching for a compressor.",
     href: "/tools/",
     link: "See all GIF and video tools",
   },
   {
-    heading: "Compress GIF online free",
-    body: "Large GIFs fail on upload limits and slow pages down. Choose Light, Balanced or Strong and the GIF is rebuilt with fewer frames per second and smaller dimensions, which are the two changes that shrink a GIF the most. The new file size is shown before you download.",
+    heading: "Making an existing GIF smaller",
+    body: "If you only have the GIF, the GIF Compressor rebuilds it with fewer frames per second and smaller dimensions: 15 fps at 90%, 12 fps at 75% or 10 fps at 60%. If the place you are posting accepts video, converting it to MP4 usually saves far more than any GIF setting.",
     href: "/gif-compressor/",
-    link: "Compress a GIF online free",
+    link: "Open the GIF Compressor",
   },
   {
-    heading: "Video compressor online, including WhatsApp-size files",
-    body: "A video compressor online should not need an account. Re-encode any MP4 or MOV as H.264 with High quality, Balanced or Small size. To compress video for WhatsApp, start with Small size, which usually brings a phone clip well under the app's file limit.",
+    heading: "Getting a phone video under a chat app's size limit",
+    body: "Phone cameras record at a high bitrate, so a one-minute clip can be hundreds of megabytes. The biggest saving is resolution: bring a 1080p or 4K clip down to 720p or 480p first, then re-encode it with the Video Compressor at CRF 28 or 32. Both steps keep the sound.",
     href: "/video-compressor/",
-    link: "Compress a video for WhatsApp",
+    link: "Open the Video Compressor",
   },
   {
     heading: "GIF to MP4: smaller and smoother",

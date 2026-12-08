@@ -16,7 +16,7 @@ export function HowItWorks() {
       <SectionHeading
         eyebrow="How It Works"
         title="From file to finished in four steps"
-        description="No manuals, no learning curve. Upload, pick a tool, tweak, and download."
+        description="Pick a tool, choose a file, adjust the settings if you want to, and download."
       />
 
       <div className="mt-16">

@@ -3,7 +3,7 @@ import { ArrowRightIcon } from "@/components/Icons";
 
 export function CtaBanner({
   title = "Ready to edit your GIFs & videos?",
-  subtitle = "Jump straight into any tool — no signup, no watermark, no waiting. Just open and create.",
+  subtitle = "Pick a tool and a file. No signup, no upload, no watermark.",
   cta = "Start Editing Now",
   href = "/tools/",
 }: {

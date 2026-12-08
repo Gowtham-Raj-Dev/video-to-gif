@@ -8,7 +8,7 @@ import { TOOLS } from "@/lib/tools";
 const TASKS = [
   { label: "Convert MP4 to GIF", href: "/video-to-gif/" },
   { label: "Convert GIF to MP4", href: "/gif-to-video/" },
-  { label: "Compress a GIF online, free", href: "/gif-compressor/" },
+  { label: "Make a GIF smaller in MB", href: "/gif-compressor/" },
   { label: "Compress a video for WhatsApp", href: "/video-compressor/" },
   { label: "Resize a GIF", href: "/gif-resize/" },
   { label: "Crop a GIF to a square", href: "/gif-crop/" },
@@ -22,7 +22,7 @@ export function ToolsSection() {
       <SectionHeading
         eyebrow="The Toolkit"
         title="A tool for every GIF & video task"
-        description="Eight powerful, browser-based tools to convert, resize, crop and compress — each one fast, private and free."
+        description="Eight browser-based tools to convert, resize, crop and compress. Each page explains its settings and when to use it."
       />
 
       <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">

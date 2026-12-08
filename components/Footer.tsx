@@ -41,8 +41,8 @@ export function Footer() {
           <div className="max-w-sm">
             <Logo />
             <p className="mt-4 text-sm leading-relaxed text-muted">
-              {SITE.tagline} Convert, compress, resize and crop GIFs and videos
-              online — free, private and watermark-free.
+              {SITE.tagline} Files are processed on your device with ffmpeg, never
+              uploaded, and downloaded without a watermark.
             </p>
             <a
               href={VIDEO_TO_IMAGES_URL}

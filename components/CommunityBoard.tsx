@@ -984,7 +984,9 @@ export function CommunityBoard({
       data-theme={theme}
       style={{ "--cb-accent": accent, "--cb-accent-ink": accentInk } as React.CSSProperties}
     >
-      <style>{BOARD_CSS}</style>
+      {/* Raw CSS: as a text child React escapes the quotes (&quot;) in the server HTML, which breaks the
+          [data-theme="dark"] selectors before hydration and causes hydration errors #425/#418/#423. */}
+      <style dangerouslySetInnerHTML={{ __html: BOARD_CSS }} />
 
       <div className="cl-comm-hero">
         <span className="cl-comm-pill">{siteName} Community</span>

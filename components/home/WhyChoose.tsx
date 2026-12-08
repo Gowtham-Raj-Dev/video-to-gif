@@ -33,8 +33,8 @@ export function WhyChoose() {
       <div className="container-px">
         <SectionHeading
           eyebrow="Why GIF Studio"
-          title="Professional tools, zero compromises"
-          description="Built to be fast, private and reliable — and completely free to use."
+          title="What you get, and what to expect"
+          description="How the tools work, what they do well, and where the limits are."
         />
 
         <StaggerGroup className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">

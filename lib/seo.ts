@@ -49,7 +49,6 @@ export function buildMetadata({
       card: "summary_large_image",
       title: socialTitle,
       description,
-      creator: SITE.twitter,
       images: [OG_IMAGE.url],
     },
   };

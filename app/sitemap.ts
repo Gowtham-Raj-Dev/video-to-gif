@@ -8,7 +8,8 @@ export const dynamic = "force-static";
 // Date the pages text last really changed. Update it by hand when content changes; a lastmod that moves on every
 // deploy teaches Google to ignore it.
 // 2026-12-06: made-up testimonials and stats removed from the home page and shared content (7dd866a).
-const LAST_CONTENT_UPDATE = "2026-12-06";
+// 2026-12-08: home and footer copy rewritten with specific, true settings; generic marketing and unbacked claims removed.
+const LAST_CONTENT_UPDATE = "2026-12-08";
 
 /**
  * Emitted as /sitemap.xml by the static export. Tool URLs come from the same
@@ -23,7 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/tools", changeFrequency: "weekly", priority: 0.9 },
     ...TOOLS.map((t) => ({ path: `/${t.slug}`, changeFrequency: "weekly" as const, priority: 0.9 })),
     { path: "/about", changeFrequency: "monthly", priority: 0.6 },
-    { path: "/community", changeFrequency: "daily", priority: 0.7 },
+    // /community is noindex while its board is empty to crawlers (see app/community/page.tsx), so it is not listed.
     { path: "/contact", changeFrequency: "monthly", priority: 0.5 },
     { path: "/privacy", changeFrequency: "monthly", priority: 0.3 },
     { path: "/terms", changeFrequency: "monthly", priority: 0.3 },

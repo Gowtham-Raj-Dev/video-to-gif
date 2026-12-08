@@ -3,8 +3,7 @@ const IS_PROD = process.env.NODE_ENV === "production";
 
 export const SITE = {
   name: "GIF Studio",
-  tagline: "Convert, Compress & Edit GIFs and Videos in Seconds.",
-  altTagline: "The fastest online GIF and Video toolkit.",
+  tagline: "Convert, compress, resize and crop GIFs and videos in your browser.",
   description:
     "Free video to GIF converter and GIF maker: MP4 to GIF, GIF to MP4, compress, resize and crop GIFs and videos in your browser. No signup, no watermark.",
   url: IS_PROD
@@ -15,7 +14,6 @@ export const SITE = {
   creatorUrl: "https://gowtham.codelove.in",
   brand: "CodeLove.in",
   brandUrl: "https://codelove.in",
-  twitter: "@gifstudio",
   email: "support@codelove.in",
 } as const;
 
