@@ -1,5 +1,10 @@
-import Link from "next/link";
-import { ArrowRightIcon } from "@/components/Icons";
+import type { Metadata } from "next";
+import { NotFoundRedirect } from "./not-found-redirect";
+
+export const metadata: Metadata = {
+  title: "404 — Page not found",
+  robots: { index: false, follow: true },
+};
 
 export default function NotFound() {
   return (
@@ -9,17 +14,10 @@ export default function NotFound() {
       </span>
       <h1 className="mt-6 font-display text-2xl font-bold">Page not found</h1>
       <p className="mt-3 max-w-md text-muted">
-        The page you're looking for doesn't exist or may have moved. Let's get you
+        The page you&apos;re looking for doesn&apos;t exist or may have moved. Let&apos;s get you
         back to editing.
       </p>
-      <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-        <Link href="/" className="btn-primary">
-          Back Home <ArrowRightIcon className="h-4 w-4" />
-        </Link>
-        <Link href="/tools/" className="btn-ghost">
-          Browse Tools
-        </Link>
-      </div>
+      <NotFoundRedirect />
     </section>
   );
 }
