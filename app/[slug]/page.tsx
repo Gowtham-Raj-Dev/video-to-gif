@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { TOOLS, getTool, getRelatedTools } from "@/lib/tools";
+import { KEYWORD_PAGES, TOOLS, getTool, getRelatedTools } from "@/lib/tools";
 import { ToolWorkspace } from "@/components/tools/ToolWorkspace";
 import { ToolCard } from "@/components/ToolCard";
 import { FaqAccordion } from "@/components/Faq";
@@ -19,7 +19,7 @@ import {
 } from "@/lib/seo";
 
 export function generateStaticParams() {
-  return TOOLS.map((t) => ({ slug: t.slug }));
+  return [...TOOLS, ...KEYWORD_PAGES].map((t) => ({ slug: t.slug }));
 }
 
 export function generateMetadata({
@@ -29,12 +29,14 @@ export function generateMetadata({
 }): Metadata {
   const tool = getTool(params.slug);
   if (!tool) return {};
-  return buildMetadata({
+  const meta = buildMetadata({
     title: tool.seoTitle,
     description: tool.metaDescription,
     path: `/${tool.slug}`,
     keywords: tool.keywords,
   });
+  // Video-only tools stay usable but leave the index to videotoimages.codelove.in (see Tool.noindex).
+  return tool.noindex ? { ...meta, robots: { index: false, follow: true } } : meta;
 }
 
 export default function ToolPage({ params }: { params: { slug: string } }) {

@@ -4,7 +4,7 @@ import { GithubIcon, GridIcon } from "@/components/Icons";
 import { HeartButton } from "@/components/HeartButton";
 import { ContactLinks } from "@/components/ContactLinks";
 import { GUIDES, NETWORK, SITE, VIDEO_TO_IMAGES_URL } from "@/lib/site";
-import { TOOLS } from "@/lib/tools";
+import { KEYWORD_PAGES, TOOLS } from "@/lib/tools";
 
 const columns = [
   {
@@ -14,7 +14,7 @@ const columns = [
   {
     title: "Resources",
     links: [
-
+      ...KEYWORD_PAGES.map((t) => ({ label: t.name, href: `/${t.slug}/` })),
       { label: "All Tools", href: "/tools/" },
       { label: "Features", href: "/#features" },
       { label: "How It Works", href: "/#how-it-works" },

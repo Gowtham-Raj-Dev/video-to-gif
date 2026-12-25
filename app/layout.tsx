@@ -27,7 +27,7 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Free Video to GIF Converter & GIF Maker | CodeLove",
+    default: "Video to GIF Converter – Free GIF Maker Online | CodeLove",
     template: "%s | GIF Studio",
   },
   description: SITE.description,
@@ -43,14 +43,14 @@ export const metadata: Metadata = {
     type: "website",
     url: absoluteUrl("/"),
     siteName: SITE.name,
-    title: "Video to GIF Converter & Free GIF Tools | GIF Studio by CodeLove",
+    title: "Video to GIF Converter – Free GIF Maker Online | CodeLove",
     description: SITE.description,
     locale: "en_US",
     images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Video to GIF Converter & Free GIF Tools | GIF Studio by CodeLove",
+    title: "Video to GIF Converter – Free GIF Maker Online | CodeLove",
     description: SITE.description,
     images: [OG_IMAGE.url],
   },

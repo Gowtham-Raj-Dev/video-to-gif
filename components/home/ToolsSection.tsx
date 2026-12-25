@@ -5,15 +5,17 @@ import { Reveal } from "@/components/ui/Reveal";
 import { ArrowRightIcon } from "@/components/Icons";
 import { TOOLS } from "@/lib/tools";
 
+// GIF searches only: the video-only tools are indexed on videotoimages.codelove.in, not here (see Tool.noindex).
 const TASKS = [
   { label: "Convert MP4 to GIF", href: "/video-to-gif/" },
+  { label: "Convert an iPhone MOV video to GIF", href: "/mov-to-gif/" },
+  { label: "Turn a screen recording into a GIF", href: "/screen-recording-to-gif/" },
+  { label: "Convert WEBM to GIF", href: "/webm-to-gif/" },
   { label: "Convert GIF to MP4", href: "/gif-to-video/" },
+  { label: "Post a GIF on Instagram or WhatsApp", href: "/gif-to-mp4-for-instagram/" },
   { label: "Make a GIF smaller in MB", href: "/gif-compressor/" },
-  { label: "Compress a video for WhatsApp", href: "/video-compressor/" },
   { label: "Resize a GIF", href: "/gif-resize/" },
   { label: "Crop a GIF to a square", href: "/gif-crop/" },
-  { label: "Crop a video to 9:16 for Reels and Shorts", href: "/video-crop/" },
-  { label: "Change a video to 720p or 480p", href: "/video-resize/" },
 ];
 
 export function ToolsSection() {
@@ -33,7 +35,7 @@ export function ToolsSection() {
 
       {/* What people search for, each linked straight to the tool that does it */}
       <div className="mx-auto mt-12 max-w-3xl rounded-xl border border-[color:var(--border)] bg-[color:var(--card)] p-6 sm:p-8">
-        <h3 className="font-display text-xl font-bold">Popular tasks</h3>
+        <h3 className="font-display text-xl font-bold">Popular GIF searches</h3>
         <ul className="mt-4 grid gap-x-6 gap-y-2.5 text-sm sm:grid-cols-2">
           {TASKS.map((t) => (
             <li key={t.href + t.label}>

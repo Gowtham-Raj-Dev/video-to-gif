@@ -62,7 +62,7 @@ export function ToolWorkspace({ tool }: { tool: Tool }) {
   const [file, setFile] = useState<File | null>(null);
   const [dragging, setDragging] = useState(false);
 
-  const processor = getProcessor(tool.slug);
+  const processor = getProcessor(tool.processor ?? tool.slug);
   const [settings, setSettings] = useState<Settings>(() =>
     processor ? defaultSettings(processor.controls) : {}
   );
