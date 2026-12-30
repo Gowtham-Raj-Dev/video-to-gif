@@ -25,7 +25,6 @@ const columns = [
     links: [
       { label: "FAQ", href: "/#faq" },
       { label: "About", href: "/about/" },
-      { label: "Community", href: "/community/" },
       { label: "Contact", href: "/contact/" },
       { label: "Privacy Policy", href: "/privacy/" },
       { label: "Terms", href: "/terms/" },
@@ -37,7 +36,7 @@ export function Footer() {
   return (
     <footer className="border-t border-[color:var(--border)] surface-alt">
       <div className="container-px pb-8 pt-[50px]">
-        <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
+        <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr_1fr]">
           <div className="max-w-sm">
             <Logo />
             <p className="mt-4 text-sm leading-relaxed text-muted">
@@ -83,70 +82,53 @@ export function Footer() {
               </ul>
             </div>
           ))}
+
+          <nav aria-label="Guides">
+            <h3 className="text-sm font-semibold text-[color:var(--fg)]">Guides</h3>
+            <ul className="mt-4 space-y-3">
+              {GUIDES.map((g) => (
+                <li key={g.href}>
+                  <a href={g.href} target="_blank" rel="noopener" className="text-sm text-muted transition hover:text-accent">
+                    {g.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
         </div>
 
-        <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
-          <h3 className="font-semibold text-[color:var(--fg)]">CodeLove network</h3>
-          {NETWORK.map((n) => (
+        {/* CodeLove network with the logo beside it, same as every CodeLove site */}
+        <div className="mt-12 grid gap-10 border-t border-[color:var(--border)] pt-8 lg:grid-cols-[1fr_auto] lg:items-start">
+          <nav aria-label="CodeLove network">
+            <h3 className="text-sm font-semibold text-[color:var(--fg)]">CodeLove network</h3>
+            <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2.5 sm:grid-cols-3 lg:grid-cols-4">
+              {NETWORK.map((n) => (
+                <li key={n.href}>
+                  <a href={n.href} target="_blank" rel="noopener" className="text-sm text-muted transition hover:text-accent">
+                    {n.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+          <div className="max-w-[260px] lg:justify-self-end">
             <a
-              key={n.href}
-              href={n.href}
+              href="https://codelove.in"
               target="_blank"
-              rel="noopener"
-              className="text-muted transition hover:text-accent"
+              rel="noopener noreferrer"
+              aria-label="CodeLove — codelove.in"
+              className="block w-fit transition-opacity hover:opacity-85"
             >
-              {n.label}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/codelove/codelove-footer-on-light.png" alt="CodeLove" width={704} height={144} loading="lazy" className="h-12 w-auto [.dark_&]:hidden" />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/codelove/codelove-footer-on-dark.png" alt="CodeLove" width={704} height={144} loading="lazy" className="hidden [.dark_&]:block h-12 w-auto" />
             </a>
-          ))}
-        </div>
-
-        <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
-          <h3 className="font-semibold text-[color:var(--fg)]">Guides</h3>
-          {GUIDES.map((g) => (
-            <a
-              key={g.href}
-              href={g.href}
-              target="_blank"
-              rel="noopener"
-              className="text-muted transition hover:text-accent"
-            >
-              {g.label}
-            </a>
-          ))}
-        </div>
-
-        {/* The parent brand and what it does, in one line — same text on every CodeLove site. */}
-        <div className="mt-8 flex flex-col gap-3 border-t border-[color:var(--border)] pt-6 sm:flex-row sm:items-center sm:gap-6">
-          <a
-            href={SITE.brandUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="CodeLove — codelove.in"
-            className="block w-fit shrink-0"
-          >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/codelove/codelove-footer-on-light.png"
-              alt="CodeLove"
-              width={704}
-              height={144}
-              loading="lazy"
-              className="h-12 w-auto [.dark_&]:hidden"
-            />
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/codelove/codelove-footer-on-dark.png"
-              alt="CodeLove"
-              width={704}
-              height={144}
-              loading="lazy"
-              className="hidden h-12 w-auto [.dark_&]:block"
-            />
-          </a>
-          <p className="text-sm leading-relaxed text-muted">
-            CodeLove makes free web tools, apps and games for creators, students and developers — simple to use, no
-            hidden fees.
-          </p>
+            {/* What CodeLove is, in one line — same text on every CodeLove site. */}
+            <p className="mt-4 text-sm leading-relaxed text-muted">
+              CodeLove makes free web tools, apps and games for creators, students and developers — simple to use, no hidden fees.
+            </p>
+          </div>
         </div>
 
         <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t border-[color:var(--border)] pt-6 text-sm text-muted sm:flex-row">

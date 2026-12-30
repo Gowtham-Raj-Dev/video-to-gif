@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { ContactForm } from "@/components/contact/ContactForm";
+import ContactPanel from "@/components/contact/ContactPanel";
 import { JsonLd } from "@/components/JsonLd";
 import { HeartIcon, SparkleIcon } from "@/components/Icons";
 import { buildMetadata, breadcrumbSchema } from "@/lib/seo";
@@ -65,7 +65,16 @@ export default function ContactPage() {
             </div>
           </div>
 
-          <ContactForm />
+          <div className="glass rounded-3xl p-5 sm:p-8">
+            <ContactPanel
+              site="videotogif.codelove.in"
+              email={SITE.email}
+              accent="#ec4899"
+              accentInk="#ffffff"
+              ways={false}
+              bugHint="What happened? Add your browser, device and video format (MP4, MOV, WebM…)."
+            />
+          </div>
         </div>
       </section>
     </>

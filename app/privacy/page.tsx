@@ -13,7 +13,7 @@ export default function PrivacyPage() {
   return (
     <LegalPage
       title="Privacy Policy"
-      updated="October 10, 2026"
+      updated="December 30, 2026"
       crumbLabel="Privacy Policy"
       crumbPath="/privacy"
       intro="Your privacy matters. GIF Studio is designed to process your media directly in your browser, which means your files typically never leave your device. This policy explains what we do and don't collect."
@@ -29,6 +29,7 @@ export default function PrivacyPage() {
           heading: "Information We Collect",
           body: [
             "We do not require an account, email or signup to use any tool. We use Google Analytics to collect aggregated usage data such as pages viewed, approximate region, device and browser type. This data does not include your files or their contents.",
+            "If you send a message from the contact page, we store your name, email address and message in Google Firebase so we can read it and reply. We use it only for that. To have a message deleted, email us.",
           ],
         },
         {

@@ -26,7 +26,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...TOOLS.filter((t) => !t.noindex).map((t) => ({ path: `/${t.slug}`, changeFrequency: "weekly" as const, priority: 0.9 })),
     ...KEYWORD_PAGES.map((t) => ({ path: `/${t.slug}`, changeFrequency: "weekly" as const, priority: 0.9 })),
     { path: "/about", changeFrequency: "monthly", priority: 0.6 },
-    // /community is noindex while its board is empty to crawlers (see app/community/page.tsx), so it is not listed.
     { path: "/contact", changeFrequency: "monthly", priority: 0.5 },
     { path: "/privacy", changeFrequency: "monthly", priority: 0.3 },
     { path: "/terms", changeFrequency: "monthly", priority: 0.3 },
